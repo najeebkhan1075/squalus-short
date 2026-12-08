@@ -1,4 +1,4 @@
-name: Render USS Squalus Short (2K frames)
+name: Render USS Squalus Short (2K, frame chunks)
 
 on:
   workflow_dispatch:
@@ -6,15 +6,11 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: render-squalus
-  cancel-in-progress: false
-
 jobs:
   render:
     name: frames ${{ matrix.start }}-${{ matrix.end }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
@@ -43,7 +39,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
           cache-dependency-path: remotion/package-lock.json
       - name: Install ffmpeg (render)
@@ -51,85 +47,98 @@ jobs:
       - name: Install deps
         working-directory: remotion
         run: npm ci --no-audit --no-fund
-      - name: Install Chrome (swiftshader wrapper)
+      - name: Ensure Chrome Headless Shell (script wraps it with swiftshader)
         working-directory: remotion
-        run: |
-          npx --yes @puppeteer/browsers install chrome@stable --path "$HOME/.cache/puppeteer"
-          CHROME_BIN=$(find "$HOME/.cache/puppeteer" -type f -name chrome | head -1)
-          echo "chrome: $CHROME_BIN"
-          test -n "$CHROME_BIN" && test -x "$CHROME_BIN"
-          cat > "$HOME/chrome-wrapper.sh" <<EOF
-          #!/bin/bash
-          exec "$CHROME_BIN" --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox --disable-dev-shm-usage --disable-gpu-sandbox "\$@"
-          EOF
-          chmod +x "$HOME/chrome-wrapper.sh"
-          echo "CHROME_BIN=$HOME/chrome-wrapper.sh" >> "$GITHUB_ENV"
+        run: npx remotion browser ensure
       - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
         working-directory: remotion
         env:
-          SLUG: squalus
-          COMPOSITION: SqualusShort
-          TOTAL_FRAMES: "1972"
-          START_FRAME: ${{ matrix.start }}
-          END_FRAME: ${{ matrix.end }}
-          OUT_DIR: /tmp/frames
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
         run: node scripts/render-frames.mjs
-      - name: Verify frame count for range
+      - name: Verify exact frame count for range
         run: |
-          count=$(find /tmp/frames -name '*.jpg' | wc -l)
+          count=$(find remotion/out/frames -name '*.jpeg' | wc -l)
           expected=$(( ${{ matrix.end }} - ${{ matrix.start }} + 1 ))
           echo "frames: $count expected: $expected"
-          ls /tmp/frames | head -3; ls /tmp/frames | tail -3
+          ls remotion/out/frames | head -3; ls remotion/out/frames | tail -3
           test "$count" -eq "$expected"
+          test -f "remotion/out/frames/$(printf %05d ${{ matrix.start }}).jpeg"
+          test -f "remotion/out/frames/$(printf %05d ${{ matrix.end }}).jpeg"
       - name: Upload frame backup
         uses: actions/upload-artifact@v4
         with:
           name: frames-squalus-${{ matrix.start }}-${{ matrix.end }}
-          path: /tmp/frames/*.jpg
+          path: remotion/out/frames/*.jpeg
+          retention-days: 14
+          if-no-files-found: error
+      - name: Encode silent range mp4 (image2, 30fps)
+        run: |
+          count=$(( ${{ matrix.end }} - ${{ matrix.start }} + 1 ))
+          ffmpeg -y -f image2 -framerate 30 -start_number ${{ matrix.start }} -i remotion/out/frames/%05d.jpeg -frames:v "$count" -an -c:v libx264 -pix_fmt yuv420p -crf 16 -preset medium -r 30 range-${{ matrix.start }}-${{ matrix.end }}.mp4
+          frames=$(ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=nb_read_frames -of csv=p=0 range-${{ matrix.start }}-${{ matrix.end }}.mp4)
+          echo "encoded range frames: $frames expected: $count"
+          test "$frames" -eq "$count"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-squalus-${{ matrix.start }}-${{ matrix.end }}
+          path: range-${{ matrix.start }}-${{ matrix.end }}.mp4
           retention-days: 14
           if-no-files-found: error
 
   stitch:
-    name: stitch + encode + release
+    name: stitch + mux + QA + release
     needs: render
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install ffmpeg (stitch)
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Download all frame backups
+      - name: Download range mp4s
         uses: actions/download-artifact@v4
         with:
-          pattern: frames-squalus-*
+          pattern: range-squalus-*
           merge-multiple: true
-          path: frames
-      - name: Verify exact total frame count (1972)
+          path: ranges
+      - name: Verify 20 ranges and exact total frame count (1972)
         run: |
-          count=$(find frames -name '*.jpg' | wc -l)
-          echo "total frames: $count expected: 1972"
-          ls frames | head -3; ls frames | tail -3
-          test "$count" -eq 1972
-          test -f frames/frame-00000.jpg
-          test -f frames/frame-01971.jpg
-      - name: Encode + mux audio (no -shortest)
+          ls -lh ranges
+          test "$(find ranges -name '*.mp4' | wc -l)" -eq 20
+          total=0
+          for f in ranges/*.mp4; do
+            n=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$f")
+            echo "$f $n"
+            total=$((total + n))
+          done
+          echo "total frames: $total expected: 1972"
+          test "$total" -eq 1972
+      - name: Concat + mux audio (no -shortest)
         run: |
-          ffmpeg -y -framerate 30 -i frames/frame-%05d.jpg -c:v libx264 -pix_fmt yuv420p -crf 16 -preset medium -movflags +faststart silent.mp4
+          for f in $(ls ranges/*.mp4 | sort -V); do echo "file '$PWD/$f'"; done > concat.txt
+          cat concat.txt
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy silent.mp4
           ffmpeg -y -i silent.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart video.mp4
           ls -lh video.mp4
-      - name: Verify encoded frame count and probe
+      - name: Verify encoded exact frame count and probe
         run: |
           ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=width,height,r_frame_rate,nb_frames,nb_read_frames,duration -show_entries format=duration,size -of default=noprint_wrappers=1 video.mp4
           frames=$(ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=nb_read_frames -of csv=p=0 video.mp4)
           echo "encoded frames: $frames expected: 1972"
           test "$frames" -eq 1972
       - name: QA
-        run: python3 remotion/scripts/short_qa.py video.mp4 --expect-w 1440 --expect-h 2560 --expect-fps 30 --expect-frames 1972 --expect-duration 65.73 --audio audio/mix.wav --json qa.json && cat qa.json
+        run: |
+          pip install --quiet numpy pillow
+          python3 remotion/scripts/short_qa.py video.mp4 out/squalus/qa shots.json
       - name: Upload final artifact
         uses: actions/upload-artifact@v4
         with:
           name: squalus-final
-          path: video.mp4
+          path: |
+            video.mp4
+            out/squalus/qa
           retention-days: 30
           if-no-files-found: error
       - name: Create Release v1.0 with video.mp4
