@@ -1,0 +1,86 @@
+{
+ "duration_s": 65.735,
+ "flash": [
+  122,
+  126
+ ],
+ "fps": 30,
+ "note": "1 hook bell knocks underwater, 2 setting New Hampshire coast, 3 eighteen routine dives, 4 valve fails rear floods doors seal, 5 forward compartment wait deep, 6 Sculpin buoy telephone, 7 luckily/unluckily chamber never used, 8 Falcon lowers chamber, 9 divers dock hatch doors open, 10 cup-on-bottle analogy home, 11 trips to daylight blankets golden, 12 fourth jammed midnight golden, 13 hauled by hand all survived golden, 14 only rescue chamber honoured dock, 15 Sailfish sails golden callback",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 122
+  },
+  {
+   "id": 2,
+   "a": 122,
+   "b": 268
+  },
+  {
+   "id": 3,
+   "a": 268,
+   "b": 382
+  },
+  {
+   "id": 4,
+   "a": 382,
+   "b": 554
+  },
+  {
+   "id": 5,
+   "a": 554,
+   "b": 783
+  },
+  {
+   "id": 6,
+   "a": 783,
+   "b": 908
+  },
+  {
+   "id": 7,
+   "a": 908,
+   "b": 1060
+  },
+  {
+   "id": 8,
+   "a": 1060,
+   "b": 1187
+  },
+  {
+   "id": 9,
+   "a": 1187,
+   "b": 1287
+  },
+  {
+   "id": 10,
+   "a": 1287,
+   "b": 1400
+  },
+  {
+   "id": 11,
+   "a": 1400,
+   "b": 1519
+  },
+  {
+   "id": 12,
+   "a": 1519,
+   "b": 1615
+  },
+  {
+   "id": 13,
+   "a": 1615,
+   "b": 1750
+  },
+  {
+   "id": 14,
+   "a": 1750,
+   "b": 1825
+  },
+  {
+   "id": 15,
+   "a": 1825,
+   "b": 1972
+  }
+ ]
+}

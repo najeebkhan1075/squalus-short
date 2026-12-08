@@ -1,0 +1,154 @@
+{
+ "full_duration": 65.735292,
+ "sentence_sum_raw": 71.019124,
+ "scale": 0.925599870817894,
+ "sentences": [
+  {
+   "sentence": "A nine-ton diving bell knocked on a sunken submarine, and thirty-three men climbed out.",
+   "start": 0.0,
+   "end": 4.074,
+   "duration": 4.074,
+   "words": 14
+  },
+  {
+   "sentence": "In May nineteen thirty-nine, the new American submarine Squalus was testing dives off New Hampshire.",
+   "start": 4.074,
+   "end": 8.917,
+   "duration": 4.842,
+   "words": 15
+  },
+  {
+   "sentence": "She had dived safely eighteen times, so the next dive should have been routine.",
+   "start": 8.917,
+   "end": 12.717,
+   "duration": 3.8,
+   "words": 14
+  },
+  {
+   "sentence": "Then a huge air valve failed to close, and the sea rushed into her rear compartments.",
+   "start": 12.717,
+   "end": 16.682,
+   "duration": 3.965,
+   "words": 16
+  },
+  {
+   "sentence": "Twenty-six sailors were lost.",
+   "start": 16.682,
+   "end": 18.48,
+   "duration": 1.798,
+   "words": 4
+  },
+  {
+   "sentence": "Behind watertight doors, thirty-three men waited in cold darkness.",
+   "start": 18.48,
+   "end": 22.006,
+   "duration": 3.526,
+   "words": 9
+  },
+  {
+   "sentence": "She settled two hundred and forty-three feet down, too deep for anyone to swim up alone.",
+   "start": 22.006,
+   "end": 26.108,
+   "duration": 4.102,
+   "words": 16
+  },
+  {
+   "sentence": "Sister submarine Sculpin found her marker buoy, and Captain Naquin spoke up its telephone line.",
+   "start": 26.108,
+   "end": 30.265,
+   "duration": 4.157,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, a rescue chamber existed.",
+   "start": 30.265,
+   "end": 32.364,
+   "duration": 2.1,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, it had never rescued anyone before.",
+   "start": 32.364,
+   "end": 35.342,
+   "duration": 2.977,
+   "words": 7
+  },
+  {
+   "sentence": "Rescue ship Falcon lowered the McCann chamber, a nine-ton bell with a rubber seal.",
+   "start": 35.342,
+   "end": 39.553,
+   "duration": 4.212,
+   "words": 14
+  },
+  {
+   "sentence": "Divers guided it onto her hatch, pumped out the water, and opened both doors.",
+   "start": 39.553,
+   "end": 42.915,
+   "duration": 3.361,
+   "words": 14
+  },
+  {
+   "sentence": "It was like docking an upside-down cup onto a bottle, far underwater.",
+   "start": 42.915,
+   "end": 46.66,
+   "duration": 3.745,
+   "words": 12
+  },
+  {
+   "sentence": "Trip by trip, men rode to daylight.",
+   "start": 46.66,
+   "end": 48.733,
+   "duration": 2.072,
+   "words": 7
+  },
+  {
+   "sentence": "Three trips brought up twenty-five.",
+   "start": 48.733,
+   "end": 50.64,
+   "duration": 1.908,
+   "words": 5
+  },
+  {
+   "sentence": "On the fourth, a cable jammed with the last eight inside, after midnight.",
+   "start": 50.64,
+   "end": 53.837,
+   "duration": 3.197,
+   "words": 13
+  },
+  {
+   "sentence": "By hand, inch by inch, rescuers hauled it free.",
+   "start": 53.837,
+   "end": 56.952,
+   "duration": 3.115,
+   "words": 9
+  },
+  {
+   "sentence": "All thirty-three survived.",
+   "start": 56.952,
+   "end": 58.339,
+   "duration": 1.387,
+   "words": 3
+  },
+  {
+   "sentence": "It is still the only rescue of its kind in history.",
+   "start": 58.339,
+   "end": 60.823,
+   "duration": 2.484,
+   "words": 11
+  },
+  {
+   "sentence": "Raised and renamed Sailfish, she served through the war.",
+   "start": 60.823,
+   "end": 63.581,
+   "duration": 2.758,
+   "words": 9
+  },
+  {
+   "sentence": "The bell had knocked, and hope answered.",
+   "start": 63.581,
+   "end": 65.735,
+   "duration": 2.155,
+   "words": 7
+  }
+ ]
+}

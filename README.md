@@ -1,0 +1,4 @@
+# USS Squalus short
+Queue 4 #2 cartoon 3D short: USS Squalus (1939) — test dives off New Hampshire, main induction valve failed, 26 lost (never shown), 33 waited forward at 243 feet, Sculpin marker-buoy telephone, McCann rescue chamber from Falcon docked like an upside-down cup on a bottle, three trips brought up 25, fourth jammed after midnight with the last 8, hauled free by hand, all 33 survived, only rescue of its kind, raised and renamed Sailfish. Respectful, hope/rescue focus.
+Composition SqualusShort, 1972 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/squalus-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/squalus-short (no workflow files in repo push).

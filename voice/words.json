@@ -1,0 +1,1097 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.081
+ },
+ {
+  "word": "nine-ton",
+  "start": 0.121,
+  "end": 0.484
+ },
+ {
+  "word": "diving",
+  "start": 0.524,
+  "end": 0.807
+ },
+ {
+  "word": "bell",
+  "start": 0.847,
+  "end": 1.049
+ },
+ {
+  "word": "knocked",
+  "start": 1.089,
+  "end": 1.412
+ },
+ {
+  "word": "on",
+  "start": 1.452,
+  "end": 1.573
+ },
+ {
+  "word": "a",
+  "start": 1.613,
+  "end": 1.694
+ },
+ {
+  "word": "sunken",
+  "start": 1.734,
+  "end": 2.017
+ },
+ {
+  "word": "submarine,",
+  "start": 2.057,
+  "end": 2.501
+ },
+ {
+  "word": "and",
+  "start": 2.541,
+  "end": 2.703
+ },
+ {
+  "word": "thirty-three",
+  "start": 2.743,
+  "end": 3.268
+ },
+ {
+  "word": "men",
+  "start": 3.308,
+  "end": 3.469
+ },
+ {
+  "word": "climbed",
+  "start": 3.509,
+  "end": 3.832
+ },
+ {
+  "word": "out.",
+  "start": 3.872,
+  "end": 4.074
+ },
+ {
+  "word": "In",
+  "start": 4.074,
+  "end": 4.202
+ },
+ {
+  "word": "May",
+  "start": 4.242,
+  "end": 4.411
+ },
+ {
+  "word": "nineteen",
+  "start": 4.451,
+  "end": 4.833
+ },
+ {
+  "word": "thirty-nine,",
+  "start": 4.873,
+  "end": 5.424
+ },
+ {
+  "word": "the",
+  "start": 5.464,
+  "end": 5.634
+ },
+ {
+  "word": "new",
+  "start": 5.674,
+  "end": 5.843
+ },
+ {
+  "word": "American",
+  "start": 5.883,
+  "end": 6.265
+ },
+ {
+  "word": "submarine",
+  "start": 6.305,
+  "end": 6.729
+ },
+ {
+  "word": "Squalus",
+  "start": 6.769,
+  "end": 7.108
+ },
+ {
+  "word": "was",
+  "start": 7.148,
+  "end": 7.318
+ },
+ {
+  "word": "testing",
+  "start": 7.358,
+  "end": 7.697
+ },
+ {
+  "word": "dives",
+  "start": 7.737,
+  "end": 7.991
+ },
+ {
+  "word": "off",
+  "start": 8.031,
+  "end": 8.201
+ },
+ {
+  "word": "New",
+  "start": 8.241,
+  "end": 8.41
+ },
+ {
+  "word": "Hampshire.",
+  "start": 8.45,
+  "end": 8.917
+ },
+ {
+  "word": "She",
+  "start": 8.917,
+  "end": 9.081
+ },
+ {
+  "word": "had",
+  "start": 9.121,
+  "end": 9.285
+ },
+ {
+  "word": "dived",
+  "start": 9.325,
+  "end": 9.571
+ },
+ {
+  "word": "safely",
+  "start": 9.611,
+  "end": 9.898
+ },
+ {
+  "word": "eighteen",
+  "start": 9.938,
+  "end": 10.307
+ },
+ {
+  "word": "times,",
+  "start": 10.347,
+  "end": 10.634
+ },
+ {
+  "word": "so",
+  "start": 10.674,
+  "end": 10.797
+ },
+ {
+  "word": "the",
+  "start": 10.837,
+  "end": 11.001
+ },
+ {
+  "word": "next",
+  "start": 11.041,
+  "end": 11.246
+ },
+ {
+  "word": "dive",
+  "start": 11.286,
+  "end": 11.491
+ },
+ {
+  "word": "should",
+  "start": 11.531,
+  "end": 11.818
+ },
+ {
+  "word": "have",
+  "start": 11.858,
+  "end": 12.063
+ },
+ {
+  "word": "been",
+  "start": 12.103,
+  "end": 12.308
+ },
+ {
+  "word": "routine.",
+  "start": 12.348,
+  "end": 12.717
+ },
+ {
+  "word": "Then",
+  "start": 12.717,
+  "end": 12.913
+ },
+ {
+  "word": "a",
+  "start": 12.953,
+  "end": 13.031
+ },
+ {
+  "word": "huge",
+  "start": 13.071,
+  "end": 13.267
+ },
+ {
+  "word": "air",
+  "start": 13.307,
+  "end": 13.463
+ },
+ {
+  "word": "valve",
+  "start": 13.503,
+  "end": 13.738
+ },
+ {
+  "word": "failed",
+  "start": 13.778,
+  "end": 14.052
+ },
+ {
+  "word": "to",
+  "start": 14.092,
+  "end": 14.209
+ },
+ {
+  "word": "close,",
+  "start": 14.249,
+  "end": 14.523
+ },
+ {
+  "word": "and",
+  "start": 14.563,
+  "end": 14.719
+ },
+ {
+  "word": "the",
+  "start": 14.759,
+  "end": 14.916
+ },
+ {
+  "word": "sea",
+  "start": 14.956,
+  "end": 15.112
+ },
+ {
+  "word": "rushed",
+  "start": 15.152,
+  "end": 15.426
+ },
+ {
+  "word": "into",
+  "start": 15.466,
+  "end": 15.662
+ },
+ {
+  "word": "her",
+  "start": 15.702,
+  "end": 15.858
+ },
+ {
+  "word": "rear",
+  "start": 15.898,
+  "end": 16.094
+ },
+ {
+  "word": "compartments.",
+  "start": 16.134,
+  "end": 16.682
+ },
+ {
+  "word": "Twenty-six",
+  "start": 16.682,
+  "end": 17.297
+ },
+ {
+  "word": "sailors",
+  "start": 17.337,
+  "end": 17.785
+ },
+ {
+  "word": "were",
+  "start": 17.825,
+  "end": 18.104
+ },
+ {
+  "word": "lost.",
+  "start": 18.144,
+  "end": 18.48
+ },
+ {
+  "word": "Behind",
+  "start": 18.48,
+  "end": 18.815
+ },
+ {
+  "word": "watertight",
+  "start": 18.855,
+  "end": 19.381
+ },
+ {
+  "word": "doors,",
+  "start": 19.421,
+  "end": 19.756
+ },
+ {
+  "word": "thirty-three",
+  "start": 19.796,
+  "end": 20.418
+ },
+ {
+  "word": "men",
+  "start": 20.458,
+  "end": 20.65
+ },
+ {
+  "word": "waited",
+  "start": 20.69,
+  "end": 21.025
+ },
+ {
+  "word": "in",
+  "start": 21.065,
+  "end": 21.208
+ },
+ {
+  "word": "cold",
+  "start": 21.248,
+  "end": 21.487
+ },
+ {
+  "word": "darkness.",
+  "start": 21.527,
+  "end": 22.006
+ },
+ {
+  "word": "She",
+  "start": 22.006,
+  "end": 22.163
+ },
+ {
+  "word": "settled",
+  "start": 22.203,
+  "end": 22.518
+ },
+ {
+  "word": "two",
+  "start": 22.558,
+  "end": 22.715
+ },
+ {
+  "word": "hundred",
+  "start": 22.755,
+  "end": 23.07
+ },
+ {
+  "word": "and",
+  "start": 23.11,
+  "end": 23.268
+ },
+ {
+  "word": "forty-three",
+  "start": 23.308,
+  "end": 23.78
+ },
+ {
+  "word": "feet",
+  "start": 23.82,
+  "end": 24.017
+ },
+ {
+  "word": "down,",
+  "start": 24.057,
+  "end": 24.293
+ },
+ {
+  "word": "too",
+  "start": 24.333,
+  "end": 24.49
+ },
+ {
+  "word": "deep",
+  "start": 24.53,
+  "end": 24.727
+ },
+ {
+  "word": "for",
+  "start": 24.767,
+  "end": 24.924
+ },
+ {
+  "word": "anyone",
+  "start": 24.964,
+  "end": 25.24
+ },
+ {
+  "word": "to",
+  "start": 25.28,
+  "end": 25.398
+ },
+ {
+  "word": "swim",
+  "start": 25.438,
+  "end": 25.634
+ },
+ {
+  "word": "up",
+  "start": 25.674,
+  "end": 25.792
+ },
+ {
+  "word": "alone.",
+  "start": 25.832,
+  "end": 26.108
+ },
+ {
+  "word": "Sister",
+  "start": 26.108,
+  "end": 26.37
+ },
+ {
+  "word": "submarine",
+  "start": 26.41,
+  "end": 26.785
+ },
+ {
+  "word": "Sculpin",
+  "start": 26.825,
+  "end": 27.124
+ },
+ {
+  "word": "found",
+  "start": 27.164,
+  "end": 27.389
+ },
+ {
+  "word": "her",
+  "start": 27.429,
+  "end": 27.579
+ },
+ {
+  "word": "marker",
+  "start": 27.619,
+  "end": 27.881
+ },
+ {
+  "word": "buoy,",
+  "start": 27.921,
+  "end": 28.146
+ },
+ {
+  "word": "and",
+  "start": 28.186,
+  "end": 28.336
+ },
+ {
+  "word": "Captain",
+  "start": 28.376,
+  "end": 28.676
+ },
+ {
+  "word": "Naquin",
+  "start": 28.716,
+  "end": 28.978
+ },
+ {
+  "word": "spoke",
+  "start": 29.018,
+  "end": 29.243
+ },
+ {
+  "word": "up",
+  "start": 29.283,
+  "end": 29.395
+ },
+ {
+  "word": "its",
+  "start": 29.435,
+  "end": 29.585
+ },
+ {
+  "word": "telephone",
+  "start": 29.625,
+  "end": 30.0
+ },
+ {
+  "word": "line.",
+  "start": 30.04,
+  "end": 30.265
+ },
+ {
+  "word": "Luckily,",
+  "start": 30.265,
+  "end": 30.763
+ },
+ {
+  "word": "a",
+  "start": 30.803,
+  "end": 30.914
+ },
+ {
+  "word": "rescue",
+  "start": 30.954,
+  "end": 31.342
+ },
+ {
+  "word": "chamber",
+  "start": 31.382,
+  "end": 31.826
+ },
+ {
+  "word": "existed.",
+  "start": 31.866,
+  "end": 32.364
+ },
+ {
+  "word": "Unluckily,",
+  "start": 32.364,
+  "end": 33.005
+ },
+ {
+  "word": "it",
+  "start": 33.045,
+  "end": 33.22
+ },
+ {
+  "word": "had",
+  "start": 33.26,
+  "end": 33.493
+ },
+ {
+  "word": "never",
+  "start": 33.533,
+  "end": 33.882
+ },
+ {
+  "word": "rescued",
+  "start": 33.922,
+  "end": 34.388
+ },
+ {
+  "word": "anyone",
+  "start": 34.428,
+  "end": 34.836
+ },
+ {
+  "word": "before.",
+  "start": 34.876,
+  "end": 35.342
+ },
+ {
+  "word": "Rescue",
+  "start": 35.342,
+  "end": 35.653
+ },
+ {
+  "word": "ship",
+  "start": 35.693,
+  "end": 35.916
+ },
+ {
+  "word": "Falcon",
+  "start": 35.956,
+  "end": 36.267
+ },
+ {
+  "word": "lowered",
+  "start": 36.307,
+  "end": 36.663
+ },
+ {
+  "word": "the",
+  "start": 36.703,
+  "end": 36.881
+ },
+ {
+  "word": "McCann",
+  "start": 36.921,
+  "end": 37.232
+ },
+ {
+  "word": "chamber,",
+  "start": 37.272,
+  "end": 37.672
+ },
+ {
+  "word": "a",
+  "start": 37.712,
+  "end": 37.801
+ },
+ {
+  "word": "nine-ton",
+  "start": 37.841,
+  "end": 38.242
+ },
+ {
+  "word": "bell",
+  "start": 38.282,
+  "end": 38.504
+ },
+ {
+  "word": "with",
+  "start": 38.544,
+  "end": 38.766
+ },
+ {
+  "word": "a",
+  "start": 38.806,
+  "end": 38.895
+ },
+ {
+  "word": "rubber",
+  "start": 38.935,
+  "end": 39.247
+ },
+ {
+  "word": "seal.",
+  "start": 39.287,
+  "end": 39.553
+ },
+ {
+  "word": "Divers",
+  "start": 39.553,
+  "end": 39.808
+ },
+ {
+  "word": "guided",
+  "start": 39.848,
+  "end": 40.103
+ },
+ {
+  "word": "it",
+  "start": 40.143,
+  "end": 40.253
+ },
+ {
+  "word": "onto",
+  "start": 40.293,
+  "end": 40.475
+ },
+ {
+  "word": "her",
+  "start": 40.515,
+  "end": 40.661
+ },
+ {
+  "word": "hatch,",
+  "start": 40.701,
+  "end": 40.956
+ },
+ {
+  "word": "pumped",
+  "start": 40.996,
+  "end": 41.251
+ },
+ {
+  "word": "out",
+  "start": 41.291,
+  "end": 41.436
+ },
+ {
+  "word": "the",
+  "start": 41.476,
+  "end": 41.622
+ },
+ {
+  "word": "water,",
+  "start": 41.662,
+  "end": 41.917
+ },
+ {
+  "word": "and",
+  "start": 41.957,
+  "end": 42.103
+ },
+ {
+  "word": "opened",
+  "start": 42.143,
+  "end": 42.398
+ },
+ {
+  "word": "both",
+  "start": 42.438,
+  "end": 42.62
+ },
+ {
+  "word": "doors.",
+  "start": 42.66,
+  "end": 42.915
+ },
+ {
+  "word": "It",
+  "start": 42.915,
+  "end": 43.056
+ },
+ {
+  "word": "was",
+  "start": 43.096,
+  "end": 43.285
+ },
+ {
+  "word": "like",
+  "start": 43.325,
+  "end": 43.561
+ },
+ {
+  "word": "docking",
+  "start": 43.601,
+  "end": 43.979
+ },
+ {
+  "word": "an",
+  "start": 44.019,
+  "end": 44.161
+ },
+ {
+  "word": "upside-down",
+  "start": 44.201,
+  "end": 44.768
+ },
+ {
+  "word": "cup",
+  "start": 44.808,
+  "end": 44.996
+ },
+ {
+  "word": "onto",
+  "start": 45.036,
+  "end": 45.272
+ },
+ {
+  "word": "a",
+  "start": 45.312,
+  "end": 45.407
+ },
+ {
+  "word": "bottle,",
+  "start": 45.447,
+  "end": 45.825
+ },
+ {
+  "word": "far",
+  "start": 45.865,
+  "end": 46.054
+ },
+ {
+  "word": "underwater.",
+  "start": 46.094,
+  "end": 46.66
+ },
+ {
+  "word": "Trip",
+  "start": 46.66,
+  "end": 46.915
+ },
+ {
+  "word": "by",
+  "start": 46.955,
+  "end": 47.107
+ },
+ {
+  "word": "trip,",
+  "start": 47.147,
+  "end": 47.453
+ },
+ {
+  "word": "men",
+  "start": 47.493,
+  "end": 47.696
+ },
+ {
+  "word": "rode",
+  "start": 47.736,
+  "end": 47.991
+ },
+ {
+  "word": "to",
+  "start": 48.031,
+  "end": 48.184
+ },
+ {
+  "word": "daylight.",
+  "start": 48.224,
+  "end": 48.733
+ },
+ {
+  "word": "Three",
+  "start": 48.733,
+  "end": 49.024
+ },
+ {
+  "word": "trips",
+  "start": 49.064,
+  "end": 49.355
+ },
+ {
+  "word": "brought",
+  "start": 49.395,
+  "end": 49.784
+ },
+ {
+  "word": "up",
+  "start": 49.824,
+  "end": 49.969
+ },
+ {
+  "word": "twenty-five.",
+  "start": 50.009,
+  "end": 50.64
+ },
+ {
+  "word": "On",
+  "start": 50.64,
+  "end": 50.751
+ },
+ {
+  "word": "the",
+  "start": 50.791,
+  "end": 50.937
+ },
+ {
+  "word": "fourth,",
+  "start": 50.977,
+  "end": 51.271
+ },
+ {
+  "word": "a",
+  "start": 51.311,
+  "end": 51.385
+ },
+ {
+  "word": "cable",
+  "start": 51.425,
+  "end": 51.645
+ },
+ {
+  "word": "jammed",
+  "start": 51.685,
+  "end": 51.942
+ },
+ {
+  "word": "with",
+  "start": 51.982,
+  "end": 52.165
+ },
+ {
+  "word": "the",
+  "start": 52.205,
+  "end": 52.352
+ },
+ {
+  "word": "last",
+  "start": 52.392,
+  "end": 52.576
+ },
+ {
+  "word": "eight",
+  "start": 52.616,
+  "end": 52.836
+ },
+ {
+  "word": "inside,",
+  "start": 52.876,
+  "end": 53.17
+ },
+ {
+  "word": "after",
+  "start": 53.21,
+  "end": 53.43
+ },
+ {
+  "word": "midnight.",
+  "start": 53.47,
+  "end": 53.837
+ },
+ {
+  "word": "By",
+  "start": 53.837,
+  "end": 54.012
+ },
+ {
+  "word": "hand,",
+  "start": 54.052,
+  "end": 54.401
+ },
+ {
+  "word": "inch",
+  "start": 54.441,
+  "end": 54.732
+ },
+ {
+  "word": "by",
+  "start": 54.772,
+  "end": 54.947
+ },
+ {
+  "word": "inch,",
+  "start": 54.987,
+  "end": 55.336
+ },
+ {
+  "word": "rescuers",
+  "start": 55.376,
+  "end": 55.9
+ },
+ {
+  "word": "hauled",
+  "start": 55.94,
+  "end": 56.348
+ },
+ {
+  "word": "it",
+  "start": 56.388,
+  "end": 56.563
+ },
+ {
+  "word": "free.",
+  "start": 56.603,
+  "end": 56.952
+ },
+ {
+  "word": "All",
+  "start": 56.952,
+  "end": 57.146
+ },
+ {
+  "word": "thirty-three",
+  "start": 57.186,
+  "end": 57.815
+ },
+ {
+  "word": "survived.",
+  "start": 57.855,
+  "end": 58.339
+ },
+ {
+  "word": "It",
+  "start": 58.339,
+  "end": 58.459
+ },
+ {
+  "word": "is",
+  "start": 58.499,
+  "end": 58.619
+ },
+ {
+  "word": "still",
+  "start": 58.659,
+  "end": 58.9
+ },
+ {
+  "word": "the",
+  "start": 58.94,
+  "end": 59.1
+ },
+ {
+  "word": "only",
+  "start": 59.14,
+  "end": 59.34
+ },
+ {
+  "word": "rescue",
+  "start": 59.38,
+  "end": 59.661
+ },
+ {
+  "word": "of",
+  "start": 59.701,
+  "end": 59.821
+ },
+ {
+  "word": "its",
+  "start": 59.861,
+  "end": 60.021
+ },
+ {
+  "word": "kind",
+  "start": 60.061,
+  "end": 60.262
+ },
+ {
+  "word": "in",
+  "start": 60.302,
+  "end": 60.422
+ },
+ {
+  "word": "history.",
+  "start": 60.462,
+  "end": 60.823
+ },
+ {
+  "word": "Raised",
+  "start": 60.823,
+  "end": 61.122
+ },
+ {
+  "word": "and",
+  "start": 61.162,
+  "end": 61.333
+ },
+ {
+  "word": "renamed",
+  "start": 61.373,
+  "end": 61.715
+ },
+ {
+  "word": "Sailfish,",
+  "start": 61.755,
+  "end": 62.183
+ },
+ {
+  "word": "she",
+  "start": 62.223,
+  "end": 62.394
+ },
+ {
+  "word": "served",
+  "start": 62.434,
+  "end": 62.733
+ },
+ {
+  "word": "through",
+  "start": 62.773,
+  "end": 63.116
+ },
+ {
+  "word": "the",
+  "start": 63.156,
+  "end": 63.327
+ },
+ {
+  "word": "war.",
+  "start": 63.367,
+  "end": 63.581
+ },
+ {
+  "word": "The",
+  "start": 63.581,
+  "end": 63.767
+ },
+ {
+  "word": "bell",
+  "start": 63.807,
+  "end": 64.041
+ },
+ {
+  "word": "had",
+  "start": 64.081,
+  "end": 64.268
+ },
+ {
+  "word": "knocked,",
+  "start": 64.308,
+  "end": 64.728
+ },
+ {
+  "word": "and",
+  "start": 64.768,
+  "end": 64.955
+ },
+ {
+  "word": "hope",
+  "start": 64.995,
+  "end": 65.228
+ },
+ {
+  "word": "answered.",
+  "start": 65.268,
+  "end": 65.735
+ }
+]
